@@ -1,0 +1,8 @@
+Message: "The support team solved my issue quickly."
+Predicted Sentiment: Positive
+
+Message: "I am still waiting for a response."
+Predicted Sentiment: Negative
+
+Message: "The experience was average."
+Predicted Sentiment: Neutral
